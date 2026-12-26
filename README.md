@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FITBEGIN – Fitness Website Homepage
 
-## Getting Started
+## Project Overview
+FITBEGIN is a responsive fitness website homepage recreated based on the provided reference design. The project focuses on matching the original layout, visual elements, images, typography, and overall user experience.
 
-First, run the development server:
+## Technologies Used
+- Next.js 16
+- React.js
+- JavaScript
+- CSS
+- Framer Motion
+- Lucide React
+- Git and GitHub
+- Vercel
+
+## Project Structure
+```text
+FITBEGIN/
+├── public/
+│   └── images/
+├── scripts/
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── layout.js
+│   │   └── page.js
+│   └── components/
+│       ├── Top.js
+│       ├── Middle.js
+│       ├── Bottom.js
+│       └── ui.js
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Installation Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/afreen-fathima46/FITBEGIN.git
+   ```
+
+2. Navigate to the project folder:
+   ```bash
+   cd FITBEGIN
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+## Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Build Command
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The project is deployed using Vercel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- GitHub Repository: https://github.com/afreen-fathima46/FITBEGIN
+- Live Website: https://fitbegin-five.vercel.app
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To deploy your own copy, import the GitHub repository into Vercel and follow the Next.js deployment setup.
 
-## Deploy on Vercel
+## Dependencies
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- next
+- react
+- react-dom
+- framer-motion
+- lucide-react
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Other development dependencies are listed in `package.json`.
+
+## Assumptions
+
+- The provided reference screenshot is treated as the primary design reference.
+- The website is developed as a frontend homepage recreation.
+- The supplied image assets are used to reproduce the visual design.
+
+## Known Limitations
+
+- The project focuses on the frontend and does not include a connected backend or database.
+- Forms and other interactive elements may require external services or backend integration for real-world functionality.
+- Some image assets may be resized or cropped versions of the reference images.
